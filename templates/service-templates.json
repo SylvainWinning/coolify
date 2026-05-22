@@ -5223,6 +5223,23 @@
         "logo": "svgs/wordpress.svg",
         "minversion": "0.0.0"
     },
+    "wordpress-with-openlitespeed": {
+        "documentation": "https://docs.litespeedtech.com/cloud/docker/openlitespeed/?utm_source=coolify.io",
+        "slogan": "WordPress running on OpenLiteSpeed, with MariaDB and persistent site files.",
+        "compose": "c2VydmljZXM6CiAgd29yZHByZXNzOgogICAgaW1hZ2U6ICdsaXRlc3BlZWR0ZWNoL29wZW5saXRlc3BlZWQ6bGF0ZXN0JwogICAgdm9sdW1lczoKICAgIC0gJ3dvcmRwcmVzcy1maWxlczovdmFyL3d3dy92aG9zdHMvbG9jYWxob3N0L2h0bWwnCiAgICAtICdvcGVubGl0ZXNwZWVkLWNvbmZpZzovdXNyL2xvY2FsL2xzd3MvY29uZicKICAgIC0gJ29wZW5saXRlc3BlZWQtYWRtaW4tY29uZmlnOi91c3IvbG9jYWwvbHN3cy9hZG1pbi9jb25mJwogICAgLSAnb3BlbmxpdGVzcGVlZC1sb2dzOi91c3IvbG9jYWwvbHN3cy9sb2dzJwogICAgLSAnb3BlbmxpdGVzcGVlZC1hY21lOi9yb290Ly5hY21lLnNoJwogICAgZW52aXJvbm1lbnQ6CiAgICAtIFNFUlZJQ0VfRlFETl9XT1JEUFJFU1NfODAKICAgIC0gV09SRFBSRVNTX0RCX0hPU1Q9bWFyaWFkYgogICAgLSBXT1JEUFJFU1NfREJfVVNFUj0kU0VSVklDRV9VU0VSX1dPUkRQUkVTUwogICAgLSBXT1JEUFJFU1NfREJfUEFTU1dPUkQ9JFNFUlZJQ0VfUEFTU1dPUkRfV09SRFBSRVNTCiAgICAtIFdPUkRQUkVTU19EQl9OQU1FPXdvcmRwcmVzcwogICAgLSAnVFo9JHtUWjotVVRDfScKICAgIGRlcGVuZHNfb246CiAgICAgIG1hcmlhZGI6CiAgICAgICAgY29uZGl0aW9uOiBzZXJ2aWNlX2hlYWx0aHkKICAgIGNvbW1hbmQ6CiAgICAtIGJhc2gKICAgIC0gJy1sYycKICAgIC0gfAogICAgICBzZXQgLWUKICAgICAgY2QgL3Zhci93d3cvdmhvc3RzL2xvY2FsaG9zdC9odG1sCiAgICAgIGlmIFsgISAtZiB3cC1jb25maWcucGhwIF07IHRoZW4KICAgICAgICB3cCBjb3JlIGRvd25sb2FkIC0tYWxsb3ctcm9vdCAtLWZvcmNlCiAgICAgICAgd3AgY29uZmlnIGNyZWF0ZSBcCiAgICAgICAgICAtLWFsbG93LXJvb3QgXAogICAgICAgICAgLS1za2lwLWNoZWNrIFwKICAgICAgICAgIC0tZGJuYW1lPSIkV09SRFBSRVNTX0RCX05BTUUiIFwKICAgICAgICAgIC0tZGJ1c2VyPSIkV09SRFBSRVNTX0RCX1VTRVIiIFwKICAgICAgICAgIC0tZGJwYXNzPSIkV09SRFBSRVNTX0RCX1BBU1NXT1JEIiBcCiAgICAgICAgICAtLWRiaG9zdD0iJFdPUkRQUkVTU19EQl9IT1NUIgogICAgICAgIGNob3duIC1SIDEwMDA6MTAwMCAvdmFyL3d3dy92aG9zdHMvbG9jYWxob3N0L2h0bWwKICAgICAgZmkKICAgIGhlYWx0aGNoZWNrOgogICAgICB0ZXN0OgogICAgICAtIENNRAogICAgICAtIGN1cmwKICAgICAgLSAnLWYnCiAgICAgIC0gJ2h0dHA6Ly8xMjcuMC4wLjEnCiAgICAgIGludGVydmFsOiAycwogICAgICB0aW1lb3V0OiAxMHMKICAgICAgcmV0cmllczogMTAKICBtYXJpYWRiOgogICAgaW1hZ2U6ICdtYXJpYWRiOjExJwogICAgdm9sdW1lczoKICAgIC0gJ21hcmlhZGItZGF0YTovdmFyL2xpYi9teXNxbCcKICAgIGVudmlyb25tZW50OgogICAgLSBNWVNRTF9ST09UX1BBU1NXT1JEPSRTRVJWSUNFX1BBU1NXT1JEX1JPT1QKICAgIC0gTVlTUUxfREFUQUJBU0U9d29yZHByZXNzCiAgICAtIE1ZU1FMX1VTRVI9JFNFUlZJQ0VfVVNFUl9XT1JEUFJFU1MKICAgIC0gTVlTUUxfUEFTU1dPUkQ9JFNFUlZJQ0VfUEFTU1dPUkRfV09SRFBSRVNTCiAgICBoZWFsdGhjaGVjazoKICAgICAgdGVzdDoKICAgICAgLSBDTUQKICAgICAgLSBoZWFsdGhjaGVjay5zaAogICAgICAtICctLWNvbm5lY3QnCiAgICAgIC0gJy0taW5ub2RiX2luaXRpYWxpemVkJwogICAgICBpbnRlcnZhbDogNXMKICAgICAgdGltZW91dDogMjBzCiAgICAgIHJldHJpZXM6IDEwCg==",
+        "tags": [
+            "cms",
+            "blog",
+            "content",
+            "management",
+            "openlitespeed",
+            "mariadb"
+        ],
+        "category": "cms",
+        "logo": "svgs/wordpress.svg",
+        "minversion": "0.0.0",
+        "port": "80"
+    },
     "wordpress-without-database": {
         "documentation": "https://wordpress.org?utm_source=coolify.io",
         "slogan": "WordPress is open source software you can use to create a beautiful website, blog, or app.",
